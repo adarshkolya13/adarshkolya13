@@ -1,22 +1,29 @@
-# Adarsh B
+![Adarsh B · Full-stack development · Mangaluru, India](./campus.svg)
 
-I study Computer Science and Business Systems at St Joseph Engineering College, Mangaluru. I’m looking for a **software development or full-stack internship**.
+I’m a third-year Computer Science and Business Systems student at **St Joseph Engineering College**. I like building software around questions that come up on campus, from “Did someone already report that fan?” to “How much rice should we cook tomorrow?”
 
-[Portfolio](https://adarshkolya13.github.io/my-first-website/) · [LinkedIn](https://www.linkedin.com/in/adarsh-b-ba973b308/) · [Email](mailto:adarshkolya13@gmail.com)
+**Open to software development and full-stack internships** · [Portfolio](https://adarshkolya13.github.io/my-first-website/) · [LinkedIn](https://www.linkedin.com/in/adarsh-b-ba973b308/) · [Email](mailto:adarshkolya13@gmail.com)
 
-## CampusFix · PBL runner-up
+## CampusFix · 🥈 PBL runner-up
 
-If two people report a broken fan in the same room, should the maintenance office issue one work order or two?
+Two students report a broken fan in Room 3505. One says “east,” the other says “left.” Should the office issue two work orders?
 
-Our team built CampusFix with React, JavaScript, Supabase and PostgreSQL. I worked on duplicate suggestions, department approvals and printable work orders. I also fixed a crash that occurred when the complaint list encountered a new status.
+Our team built **CampusFix** to track repairs from the first report to the final check. I worked on duplicate suggestions, department approvals and printable work orders. The tricky part was letting staff spot a possible repeat without losing a second, genuine repair.
 
-[Compare three classroom reports](https://adarshkolya13.github.io/my-first-website/) · [Follow a repair from submission to verification](https://campusfix-sjec-pbl.vercel.app/#/demo)
+[**Watch a repair from start to finish →**](https://campusfix-sjec-pbl.vercel.app/#/demo) · [Try the Room 3505 example](https://adarshkolya13.github.io/my-first-website/#work)
 
-## More projects
+`React` `JavaScript` `Supabase` `PostgreSQL`
 
-- [Secure Chat](https://github.com/adarshkolya13/secure-chat) — Python networking demo with a threaded TCP server and a separate AES-GCM session for each client. The server can read messages before forwarding them.
-- [Student profiles](https://github.com/adarshkolya13/etpgit) — Two Python and Gradio forms that turn subject preferences, interests and career goals into a readable student profile.
+## [SmartMess](https://github.com/adarshkolya13/SmartMess) · Kitchen planning
 
-## Tools I work with
+I built a meal planner that combines past attendance with current confirmations to estimate portions. Once the kitchen logs what it prepared and threw away, MySQL triggers flag high waste for a meal or an individual dish.
 
-JavaScript, React, Java, Python, SQL, PostgreSQL, Git and Postman.
+[**See the dashboard →**](https://github.com/adarshkolya13/SmartMess/blob/main/docs/SmartMess-Desktop.png) · [Explore the forecasting SQL](https://github.com/adarshkolya13/SmartMess/blob/main/database/procedures.sql)
+
+`React` `Node.js` `Express` `MySQL`
+
+## Smaller projects
+
+- [**Secure Chat**](https://github.com/adarshkolya13/secure-chat) · A Python socket demo that shows why a server can still read messages when each client has its own encrypted connection.
+- [**Student profiles**](https://github.com/adarshkolya13/etpgit) · Two Gradio forms that turn interests and subject choices into a student profile.
+- **IoT gas sensor** · My hardware project alongside my web development work.
